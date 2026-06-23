@@ -1,0 +1,10 @@
+# Any of these secrets files, certificates & keys
+# should not be  pushed in the public repo
+# but pushing it for the DEMO !!!
+
+# Still including ca certificate ca.crt
+# and ca key ca.key, as they are very crucial !!
+
+ca.crt
+ca.key
+
